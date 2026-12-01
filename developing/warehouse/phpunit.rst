@@ -22,11 +22,13 @@ implemented.
    ``application/config/config.php``:
 
    * rest_api
+   * rest_api_sync
    * sref_mtb
    * data_cleaner_period_within_year
    * attribute_sets
 
 #. Copy the file ``modules/rest_api/config/rest.php.travis`` to ``rest.php``.
+#. Copy the file ``modules/rest_api_sync/config/rest_api_sync.php.travis`` to ``rest_api_sync.php``.
 #. Enable the phpUnit warehouse module. You will need to disable it after running your
    tests, if you want to access the warehouse UI. Whilst the phpUnit module is enabled,
    your warehouse will not be fully functional so do not run tests on a live server.
